@@ -208,9 +208,10 @@ projet_finale/
 
 | Metric | Value |
 |--------|-------|
-| mAP@0.5 | See chart |
-| Precision | See chart |
-| Recall | See chart |
+| **mAP@0.5** | **80.4 %** |
+| **Precision** | **80.6 %** |
+| **F1-Score** | **76.7 %** |
+| **Inference Time** | **27 ms / frame** |
 
 ![Evaluation Figure](resultat/EVALUATION%20FIG.png)
 ![Score](resultat/score.png)
