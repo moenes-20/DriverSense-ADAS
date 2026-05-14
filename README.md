@@ -42,8 +42,7 @@ simulated inside the CARLA autonomous driving environment.**
 | Component | Role |
 |---|---|
 | **Drowsiness Detector** | Webcam + dlib EAR (Eye Aspect Ratio) with dual-gate EWMA confirmation |
-| **Road Detector** | YOLOv8 (BDD100K-trained) for object detection + CLRNet for lane detection |
-| **RF-DETR** | Transformer-based real-time object detector (experimental branch) |
+| **Road Detector** | RF-DETR (transformer, BDD100K-trained) for object detection + CLRNet for lane detection |
 | **FSM Brain** | Automotive-grade Finite State Machine orchestrating the full safe-stop sequence |
 | **CARLA Bridge** | Real-time two-way Python API bridge to the CARLA simulator |
 | **PySide6 GUI** | Live multi-panel dashboard with ADAS status, video feeds, and telemetry |
@@ -60,11 +59,10 @@ Driver Awake → Drowsiness Suspected → Drowsiness Confirmed (5 s)
 
 > **BDD100K** is the largest open driving video dataset for multi-task learning.
 
-- 🔗 **Official site & download:** [https://bdd-data.berkeley.edu/](https://bdd-data.berkeley.edu/)
+- 🔗 **Official site & download:** [https://bair.berkeley.edu/blog/2018/05/30/bdd/](https://bair.berkeley.edu/blog/2018/05/30/bdd/)
 - 100 000 HD driving videos, 10 tasks (detection, segmentation, lane marking, etc.)
 - **Used in this project for:**
-  - Training the YOLOv8 object detector (vehicles, pedestrians, traffic signs)
-  - Training / fine-tuning the RF-DETR detector
+  - Training the RF-DETR transformer object detector (vehicles, pedestrians, traffic signs)
   - CLRNet lane-detection evaluation
 
 <div align="center">
@@ -206,7 +204,7 @@ projet_finale/
 
 ### 📊 Training Results
 
-#### Object Detection (RF-DETR / YOLOv8 on BDD100K)
+#### Object Detection (RF-DETR on BDD100K)
 
 | Metric | Value |
 |--------|-------|
@@ -237,8 +235,7 @@ projet_finale/
 | **Simulation** | CARLA Simulator | 0.9.15 |
 | **UI Framework** | PySide6 (Qt for Python) | ≥ 6.5 |
 | **Deep Learning** | PyTorch | ≥ 2.0 |
-| **Object Detection** | Ultralytics YOLOv8 | ≥ 8.0 |
-| **Object Detection** | RF-DETR (transformer) | — |
+| **Object Detection** | RF-DETR (transformer, BDD100K) | — |
 | **Lane Detection** | CLRNet (culane_r18) | — |
 | **Drowsiness** | dlib + EAR + EWMA | ≥ 19.24 |
 | **Computer Vision** | OpenCV | ≥ 4.8 |
@@ -401,7 +398,7 @@ projet_finale/
 │       └── shape_predictor_68_face_landmarks.dat  ← (download separately)
 │
 ├── road/                           # Road perception module
-│   ├── yolo_detector.py            # YOLOv8 + CLRNet integrated detector
+│   ├── yolo_detector.py            # RF-DETR + CLRNet integrated detector
 │   └── culane_r18.pth              ← (download separately)
 │
 ├── fsm/
