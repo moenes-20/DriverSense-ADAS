@@ -1,0 +1,25 @@
+# ── Core UI ──────────────────────────────────────────────────────────────────
+PySide6>=6.5.0
+
+# ── Computer Vision ───────────────────────────────────────────────────────────
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# ── Deep Learning ─────────────────────────────────────────────────────────────
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.0.0          # YOLOv8 / RF-DETR object detection
+
+# ── Drowsiness Detection ──────────────────────────────────────────────────────
+dlib>=19.24.0
+imutils>=0.5.4
+scipy>=1.10.0
+
+# ── Messaging / IPC ───────────────────────────────────────────────────────────
+pyzmq>=25.0.0
+
+# ── CARLA Python API (install manually — see README) ─────────────────────────
+# carla==0.9.15   # NOT on PyPI — installed via the CARLA SDK egg/wheel
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+PyYAML>=6.0

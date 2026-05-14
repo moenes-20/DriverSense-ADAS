@@ -1,0 +1,59 @@
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+clrnet_venv/
+carla37/
+*.venv
+
+# ── Model weights (too large for git — download links in README) ──────────────
+*.pt
+*.pth
+*.onnx
+*.weights
+*.dat
+road/culane_r18.pth
+drowsiness/models/shape_predictor_68_face_landmarks.dat
+
+# ── Windows batch duplicates ──────────────────────────────────────────────────
+drive - Copie*.bat
+drive - Copie*.bat
+
+# ── Python backup/copy files ──────────────────────────────────────────────────
+*- Copie*.py
+*- Copie*.py
+* - Copie (*).py
+
+# ── Qt UI backup copies ───────────────────────────────────────────────────────
+*- Copie*.ui
+driversense1*.ui
+driversense2*.ui
+driversense org*.ui
+
+# ── CARLA internal/note files ─────────────────────────────────────────────────
+carla/encienet.txt
+carla/note.txt
+carla/mod.docx
+carla/*- Copie*.py
+
+# ── OS / IDE ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+*.code-workspace
+
+# ── Logs / temp ───────────────────────────────────────────────────────────────
+*.log
+*.tmp
